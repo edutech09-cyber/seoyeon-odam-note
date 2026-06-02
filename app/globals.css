@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #1a1a2e;
+  --roblox-red: #e2231a;
+  --roblox-blue: #006eb7;
+  --roblox-green: #00a650;
+  --roblox-yellow: #ffd700;
+  --roblox-orange: #f26522;
+  --roblox-purple: #7b2d8b;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: "Arial Rounded MT Bold", "Arial", Helvetica, sans-serif;
+}
+
+.roblox-btn {
+  border-bottom: 4px solid rgba(0,0,0,0.3);
+  transition: all 0.1s ease;
+}
+
+.roblox-btn:active {
+  border-bottom: 1px solid rgba(0,0,0,0.3);
+  transform: translateY(3px);
+}
+
+.roblox-card {
+  border: 3px solid #e0e0e0;
+  border-bottom: 5px solid #c0c0c0;
+  border-radius: 12px;
+}
+
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+.bounce-slow {
+  animation: bounce-slow 2s ease-in-out infinite;
+}
